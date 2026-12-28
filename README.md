@@ -15,7 +15,13 @@ App de barra de menus para Mac que acompanha a **Dell Universal Dock UD22**.
 - Rede da dock, tráfego ao vivo e teste de velocidade
 - Dock em 3D
 
-## Como instalar
+## Baixar
+
+Pegue o `DockUD22.zip` na [página de Releases](https://github.com/RazielID752/DockUD22/releases/latest), descompacte e arraste o app para **Aplicativos**.
+
+O app não é notarizado pela Apple, então o macOS bloqueia a primeira abertura. Tente abrir uma vez e depois vá em **Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim**.
+
+## Compilar do código
 
 Requer macOS 13 ou mais novo e as ferramentas de linha de comando do Xcode (`xcode-select --install`).
 

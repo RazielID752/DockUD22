@@ -10,8 +10,15 @@ mkdir -p "$APP/Contents/MacOS"
 swiftc -swift-version 5 Sources/Protocolo.swift Tests/main.swift -o build/testes
 ./build/testes
 
-swiftc -swift-version 5 -parse-as-library -O -target "$(uname -m)-apple-macos13.0" \
-    Sources/*.swift -o "$APP/Contents/MacOS/DockUD22"
+# Por padrão compila para este Mac; ARCHS="arm64 x86_64" gera um app universal
+ARCHS="${ARCHS:-$(uname -m)}"
+partes=()
+for a in $ARCHS; do
+    swiftc -swift-version 5 -parse-as-library -O -target "$a-apple-macos13.0" \
+        Sources/*.swift -o "build/DockUD22-$a"
+    partes+=("build/DockUD22-$a")
+done
+lipo -create "${partes[@]}" -output "$APP/Contents/MacOS/DockUD22"
 
 cat > "$APP/Contents/Info.plist" <<'PLIST'
 <?xml version="1.0" encoding="UTF-8"?>
