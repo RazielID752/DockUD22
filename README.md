@@ -6,6 +6,15 @@ App de barra de menus para Mac que acompanha a **Dell Universal Dock UD22**.
 
 > Projeto independente, sem vínculo com a Dell. "Dell" é marca do respectivo dono.
 
+<p align="center">
+  <img src="docs/painel.png" width="337" alt="Painel do DockUD22 na barra de menus, com a dock em 3D, temperatura, ventoinha e monitores">
+</p>
+
+<p align="center">
+  Na barra de menus, o ícone e a temperatura ficam sempre à vista:<br>
+  <img src="docs/barra.png" width="62" alt="Ícone da dock e 59° na barra de menus">
+</p>
+
 ## O que mostra
 
 - Temperatura da dock, com gráfico da última hora e aviso de superaquecimento
