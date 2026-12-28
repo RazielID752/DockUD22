@@ -1,0 +1,43 @@
+<img src="docs/icone.png" width="128" alt="Ícone do DockUD22">
+
+# DockUD22
+
+App de barra de menus para Mac que acompanha a **Dell Universal Dock UD22**.
+
+> Projeto independente, sem vínculo com a Dell. "Dell" é marca do respectivo dono.
+
+## O que mostra
+
+- Temperatura da dock, com gráfico da última hora e aviso de superaquecimento
+- Rotação da ventoinha
+- Monitores externos conectados
+- Aparelhos USB e discos (com botão de ejetar)
+- Rede da dock, tráfego ao vivo e teste de velocidade
+- Dock em 3D
+
+## Como instalar
+
+Requer macOS 13 ou mais novo e as ferramentas de linha de comando do Xcode (`xcode-select --install`).
+
+```bash
+git clone https://github.com/RazielID752/DockUD22.git
+cd DockUD22
+bash build.sh
+open build/DockUD22.app
+```
+
+## Segurança
+
+O app só **lê** o controlador da dock; não grava nada nele. O protocolo foi descoberto por
+engenharia reversa e pode não valer para outras versões de firmware. Use por sua conta e risco.
+
+O controle manual da ventoinha está comentado no código: não há um jeito confirmado de voltar
+ao modo automático sem tirar a dock da tomada.
+
+## Apoie
+
+Se o app for útil, deixe uma estrela ⭐ e conte nas *issues* como ele se comportou na sua dock.
+
+## Licença
+
+[MIT](LICENSE)

@@ -1,0 +1,13 @@
+build/
+.DS_Store
+PLANO.md
+
+# Fotos do produto e marca da Dell: ficam só na máquina local
+Resources/frente.png
+Resources/direita.png
+Resources/topo.png
+Resources/traseira.png
+Resources/logo.png
+Resources/rot_frente.png
+Resources/rot_tras.png
+Resources/dock.usdz
